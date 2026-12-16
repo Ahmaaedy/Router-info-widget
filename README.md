@@ -17,7 +17,7 @@ Session: Down 12.3 MB  Up 1.2 MB  (2540 s connected)
 
 The API details (login flow, hashing, battery fields) came from a read-only recon of the portal's JavaScript.
 
-## From script to widget
+## From script to widget 
 
 The script was then translated to Kotlin and turned into a home-screen widget. The login and fetch logic is the same, now in `RouterApi.kt`. The rest of the app exists to run it on a schedule and display the result.
 
