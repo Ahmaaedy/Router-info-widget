@@ -85,7 +85,7 @@ The widget size is set in `app/src/main/res/xml/battery_widget_info.xml` (`targe
 
 - The session data fields (`realtime_rx_bytes`, `realtime_tx_bytes`) are the usual ZTE names and have not been confirmed on this router. If the data line doesn't appear, change the two constants at the top of `RouterApi.kt`.
 - The login allows a limited number of wrong attempts (`MAX_LOGIN_COUNT` is 5 on this firmware), so make sure the saved password is correct.
-- The 10-minute refresh is best-effort. Android may delay it when the phone is idle or in battery saver.
+- The 10-minute refresh is best-effort.aandroid may delay it when the phone is idle or in battery saver.
 - The router uses plain HTTP on the local network, so the app allows cleartext traffic.
 
 ## Planned
