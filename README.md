@@ -9,8 +9,7 @@ The project started as a small Python script, `logic.py`. The router's web porta
 1. Fetches a fresh single-use `LD` token from the router.
 2. Logs in the same way the portal's JavaScript does: `password = SHA256(SHA256(plaintext) + LD)`, sent to `/goform/goform_set_cmd_process`.
 3. Reads the battery percentage, charging state and session data counters from `/goform/goform_get_cmd_process`.
-4. Converts the percentage to bars using the portal's own icon thresholds, and prints something like:
-
+4. Converts the percentage to bars using the portal's own icon thresholds, and prints something like:
 ```
 Battery: 2 of 4 bars (~47%), on battery
 Session: Down 12.3 MB  Up 1.2 MB  (2540 s connected)
