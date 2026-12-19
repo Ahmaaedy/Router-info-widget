@@ -15,7 +15,7 @@ Battery: 2 of 4 bars (~47%), on battery
 Session: Down 12.3 MB  Up 1.2 MB  (2540 s connected)
 ```
 
-The API details (login flow, hashing, battery fields) came from a read-only recon of the portal's JavaScript.
+The API details (login flow, hashing, battery fields) came from a read-only reccon of the portal's JavaScript.
 
 ## From script to widget 
 
